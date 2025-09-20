@@ -31,7 +31,7 @@ void cl_free_heap_object (cl_heap* pointer)
 // C++ compilers may not understand #ident), is not lost in object formats
 // like a.out, and is taken into account by "intelligent" strings commands.
 
-static const char * copyright_notice[] = {
+static const char copyright_notice[] = {
   "                                                                    \n"
   "Copyright (c)      Bruno Haible 1988-2024                           \n"
   "Copyright (c)   Richard Kreckel 2000-2024                           \n"
@@ -48,11 +48,10 @@ static const char * copyright_notice[] = {
   "General Public License for more details.                            \n"
   "                                                                    \n"
   "You should have received a copy of the GNU General Public License   \n"
-  "along with this program; if not, write to the Free Software         \n"
-  "Foundation, 51 Franklin Street, Fifth Floor, Boston, MA             \n"
-  "02110-1301, USA.\n"
+  "along with this program. If not, see                                \n"
+  "<https://www.gnu.org/licenses/>.\n"
   "                                                                    ",
-  (const char *) &copyright_notice
 };
+static const char * force_keep_copyright_notice = copyright_notice;
 
 }  // namespace cln
