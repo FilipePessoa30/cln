@@ -1,0 +1,4 @@
+module(name = "cln", version = "0.0.0")
+bazel_dep(name = "rules_cc", version = "0.0.9")
+bazel_dep(name = "bazel_skylib", version = "1.4.2")
+bazel_dep(name = "gmp", version = "0.0.0")
