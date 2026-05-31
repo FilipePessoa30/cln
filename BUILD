@@ -33,7 +33,8 @@ cc_library(
         ["src/**/*.c", "src/**/*.cc"],
         allow_empty = True,
         exclude = [
-            # Platform assembly files (not valid C++ on all compilers)
+            # Platform assembly files — only exclude arch-specific ones
+            # (cl_asm_.cc is the x86 dispatcher and MUST be compiled)
             "src/base/digitseq/cl_asm_hppa_.cc",
             "src/base/digitseq/cl_asm_i386_.cc",
             "src/base/digitseq/cl_asm_arm_.cc",
@@ -43,17 +44,6 @@ cc_library(
             "src/base/digitseq/cl_asm_sparc64_.cc",
             "src/base/digitseq/cl_asm_sparc_.cc",
             "src/polynomial/elem/cl_asm_sparc_GF2.cc",
-            # Include-only .cc files (used as headers in other .cc files; must NOT be compiled standalone)
-            "src/float/sfloat/**/*.cc",
-            "src/float/ffloat/**/*.cc",
-            "src/float/dfloat/**/*.cc",
-            "src/float/lfloat/**/*.cc",
-            "src/rational/misc/**/*.cc",
-            "src/integer/misc/**/*.cc",
-            "src/integer/conv/**/*.cc",
-            "src/complex/algebraic/cl_C_abs_aux.cc",
-            "src/real/conv/cl_F_from_R_def.cc",
-            "src/real/algebraic/cl_RA_sqrt.cc",
         ],
     ),
     hdrs = glob([
