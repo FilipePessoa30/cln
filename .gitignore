@@ -166,3 +166,4 @@ core
 *.kate-swp
 .#*
 \#*#
+/conftest.s
